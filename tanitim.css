@@ -1,0 +1,33 @@
+/* 1. Bölüm: Tanıtım (Hero) */
+.hero {
+    background-color: #3E2419;
+    color: #FAF6F0;
+    text-align: center;
+    padding: 110px 20px;
+}
+
+.hero h1 {
+    font-size: 40px;
+    color: #D4AF37;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 18px;
+    max-width: 650px;
+    margin: 0 auto 30px auto;
+}
+
+.buton {
+    background-color: #D4AF37;
+    color: #2C1A12;
+    padding: 12px 28px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    display: inline-block;
+}
+
+.buton:hover {
+    background-color: #b8952b;
+}

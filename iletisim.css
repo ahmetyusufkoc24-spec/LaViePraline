@@ -1,0 +1,20 @@
+/* 4. Bölüm: Saatler ve Takvim Tablosu */
+.saat-tablosu {
+    width: 100%;
+    max-width: 700px;
+    margin: 0 auto;
+    border-collapse: collapse;
+    background-color: #FFFFFF;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.saat-tablosu th, .saat-tablosu td {
+    padding: 16px;
+    border: 1px solid #E0D5C5;
+    text-align: center;
+}
+
+.saat-tablosu th {
+    background-color: #3E2419;
+    color: #D4AF37;
+}

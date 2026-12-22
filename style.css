@@ -1,0 +1,114 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Georgia, serif;
+}
+
+html {
+    scroll-behavior: smooth; /* Menüye basınca yumuşak kaydırma */
+}
+
+body {
+    background-color: #FAF6F0;
+    color: #2C1A12;
+    line-height: 1.6;
+}
+
+/* Üst Menü */
+header {
+    background-color: #2C1A12;
+    color: #FAF6F0;
+    padding: 20px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap; /* Telefonda menü alta geçsin */
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #D4AF37;
+}
+
+nav a {
+    color: #FAF6F0;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: #D4AF37;
+}
+
+/* Genel Bölüm Ayarları */
+.bolum {
+    padding: 70px 40px;
+    text-align: center;
+}
+
+.bolum h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.alt-baslik {
+    color: #6E5447;
+    margin-bottom: 35px;
+}
+
+.krem-arka-plan {
+    background-color: #EFE6D8;
+}
+
+/* 5. Bölüm: Adres (Footer) */
+footer {
+    background-color: #2C1A12;
+    color: #FAF6F0;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+footer h2 {
+    color: #D4AF37;
+    margin-bottom: 15px;
+    font-size: 26px;
+}
+
+.telif {
+    margin-top: 25px;
+    font-size: 13px;
+    color: #A8988E;
+}
+
+/* Telefon görünümü */
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        padding: 15px;
+        position: static;
+    }
+
+    nav {
+        text-align: center;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px 8px;
+    }
+
+    .bolum {
+        padding: 40px 15px;
+    }
+
+    .saat-tablosu th, .saat-tablosu td {
+        padding: 8px;
+        font-size: 14px;
+    }
+}

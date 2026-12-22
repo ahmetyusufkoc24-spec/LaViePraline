@@ -1,0 +1,22 @@
+/* Nasıl Hazırlanıyor bölümü */
+.aciklama {
+    max-width: 750px;
+    margin: 0 auto 30px auto;
+    font-size: 18px;
+}
+
+/* 3. Bölüm: Video Kutusu */
+.video-kutusu {
+    max-width: 650px;
+    margin: 0 auto;
+    background-color: #2C1A12;
+    padding: 15px;
+    border-radius: 8px;
+    color: #FAF6F0;
+}
+
+.video-not {
+    font-size: 13px;
+    color: #D4AF37;
+    margin-top: 10px;
+}
